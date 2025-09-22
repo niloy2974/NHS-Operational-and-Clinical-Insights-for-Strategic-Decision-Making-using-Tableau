@@ -18,7 +18,7 @@ This dual-dashboard [(Tableau Link)](https://public.tableau.com/views/CapstoneVi
 ## Dashboards
 This visualisation was developed to assist NHS country directors in gaining insight into internal operational indicators and the key causes behind patient admissions. It is composed of two dashboards: the first focuses on the operational aspects of hospital efficiency, staffing, and patient load across regions; the second examines diagnostic trends and the severity of cases leading to consultation and admission. Together, these dashboards aim to support informed decision-making and identify critical pressure points within the healthcare system.
 ### Dashboard One: Regional Workforce and Patient Demand Overview
-![Dashboard One]()
+![Dashboard One](https://github.com/niloy2974/NHS-Operational-and-Clinical-Insights-for-Strategic-Decision-Making-using-Tableau/blob/main/dashboards/Regional%20Workforce%20and%20Patient%20Demand%20Overview.jpg)
 
 The first dashboard presents a regional overview of consultations, admissions, and workforce data. It aims to highlight imbalances between patient demand and available staff resources, enabling NHS directors to assess where intervention is most urgently required.
 #### Hospital-based Consultation, Admission and Staff Map
@@ -28,7 +28,7 @@ The ‘top 10 towns based on consultation’ tree map provides further clarity o
 #### Staff Distribution Coxcomb Chart and Staff Numbers' Impact on Wait Time Scatter Plot
 The ‘staff distribution’ coxcomb chart breaks down workforce composition by region, allowing analysis of whether the type and number of staff align with local patient demands. It highlights potential gaps in specialisation and regional staffing strategies. This is further examined through the ‘staff numbers’ impact on wait time’ scatter plot, which explores how staffing levels correlate with patient waiting times. While most regions show an expected negative relationship between staff and wait time, the North West displays a more pronounced effect. Increased staff numbers significantly reduce wait times in this region, indicating that further staff allocation could enhance operational efficiency. However, in the South West, an unusual positive trend emerges, where more staff correlates with longer wait times. This raises concerns about staff efficiency, skill level, or systemic inefficiencies that prevent increased staffing from producing the intended effect. This insight calls for a more critical evaluation of workforce planning beyond simple headcounts.
 ### Dashboard Two: Key Diagnostic and Emergency Admission Trends
-![Dashboard Two]()
+![Dashboard Two](https://github.com/niloy2974/NHS-Operational-and-Clinical-Insights-for-Strategic-Decision-Making-using-Tableau/blob/main/dashboards/Key%20Diagnostic%20and%20Emergency%20Admission%20Trends.jpg)
 
 The second dashboard focuses on the clinical dimension, analysing diagnostic causes behind consultations and admissions. This shift in perspective offers a more detailed understanding of the types of conditions that strain NHS resources and the age groups most affected.
 #### Top 10 Causes based on Consultations Network Diagram
